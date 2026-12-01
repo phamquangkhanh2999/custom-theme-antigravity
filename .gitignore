@@ -1,0 +1,19 @@
+# Build & runtime outputs
+dist/*
+!dist/theme_payload.js
+daemon.log
+daemon.pid
+theme_config.json
+silent-start.vbs
+
+# OS / Python / Node junk
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Release packages and temporary writes
+release/
+*.tmp
+SHA256SUMS.txt
